@@ -1,0 +1,33 @@
+2025-08-12 00:02:06 [main] DEBUG api.test.UserTests2 - debugging UserTests class
+2025-08-12 00:02:06 [main] INFO  api.test.UserTests2 - Creating a new user with username:
+2025-08-12 00:02:10 [main] INFO  api.test.UserTests2 - User created successfully with username:
+2025-08-12 00:02:10 [main] INFO  api.test.UserTests2 - *********Retrieving user with username:***********
+2025-08-12 00:02:12 [main] INFO  api.test.UserTests2 - *********Updating user with username:***********
+2025-08-12 00:02:14 [main] INFO  api.test.UserTests2 - *********User updated successfully with username:********
+2025-08-12 00:02:16 [main] INFO  api.test.UserTests2 - *********Deleting user with username:***********
+2025-08-12 00:02:18 [main] INFO  api.test.UserTests2 - *********User deleted successfully with username:********
+2025-08-12 00:08:56 [main] DEBUG api.test.UserTests2 - debugging UserTests class
+2025-08-12 00:08:56 [main] INFO  api.test.UserTests2 - Creating a new user with username:
+2025-08-12 00:09:00 [main] INFO  api.test.UserTests2 - User created successfully with username:
+2025-08-12 00:09:00 [main] INFO  api.test.UserTests2 - *********Retrieving user with username:***********
+2025-08-12 00:09:02 [main] INFO  api.test.UserTests2 - *********Updating user with username:***********
+2025-08-12 00:09:04 [main] INFO  api.test.UserTests2 - *********User updated successfully with username:********
+2025-08-12 00:09:06 [main] INFO  api.test.UserTests2 - *********Deleting user with username:***********
+2025-08-12 00:09:07 [main] INFO  api.test.UserTests2 - *********User deleted successfully with username:********
+2025-08-12 00:11:00 [main] DEBUG api.test.UserTests2 - debugging UserTests class
+2025-08-12 00:11:00 [main] INFO  api.test.UserTests2 - Creating a new user with username:
+2025-08-12 00:11:03 [main] INFO  api.test.UserTests2 - User created successfully with username:
+2025-08-12 00:11:03 [main] INFO  api.test.UserTests2 - *********Retrieving user with username:***********
+2025-08-12 00:11:06 [main] INFO  api.test.UserTests2 - *********Updating user with username:***********
+2025-08-12 00:11:07 [main] INFO  api.test.UserTests2 - *********User updated successfully with username:********
+2025-08-12 00:11:10 [main] INFO  api.test.UserTests2 - *********Deleting user with username:***********
+2025-08-12 00:11:11 [main] INFO  api.test.UserTests2 - *********User deleted successfully with username:********
+2025-08-12 11:52:58 [main] DEBUG api.test.UserTests2 - debugging UserTests class
+2025-08-12 11:52:59 [main] INFO  api.test.UserTests2 - Creating a new user with username:
+2025-08-12 11:53:06 [main] INFO  api.test.UserTests2 - User created successfully with username:
+2025-08-12 11:53:06 [main] INFO  api.test.UserTests2 - *********Retrieving user with username:***********
+2025-08-12 11:53:09 [main] INFO  api.test.UserTests2 - *********User retrieved successfully with username:********
+2025-08-12 11:53:09 [main] INFO  api.test.UserTests2 - *********Updating user with username:***********
+2025-08-12 11:53:10 [main] INFO  api.test.UserTests2 - *********User updated successfully with username:********
+2025-08-12 11:53:13 [main] INFO  api.test.UserTests2 - *********Deleting user with username:***********
+2025-08-12 11:53:15 [main] INFO  api.test.UserTests2 - *********User deleted successfully with username:********
